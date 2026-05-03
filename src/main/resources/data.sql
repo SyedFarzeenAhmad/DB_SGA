@@ -1,0 +1,27 @@
+INSERT INTO students (id, name, email) VALUES (1, 'Ava Brooks', 'ava.brooks@example.com');
+INSERT INTO students (id, name, email) VALUES (2, 'Liam Carter', 'liam.carter@example.com');
+INSERT INTO students (id, name, email) VALUES (3, 'Mia Reynolds', 'mia.reynolds@example.com');
+INSERT INTO students (id, name, email) VALUES (4, 'Noah Patel', 'noah.patel@example.com');
+INSERT INTO students (id, name, email) VALUES (5, 'Sophia Lee', 'sophia.lee@example.com');
+INSERT INTO students (id, name, email) VALUES (6, 'Ethan Chen', 'ethan.chen@example.com');
+INSERT INTO students (id, name, email) VALUES (7, 'Isabella King', 'isabella.king@example.com');
+INSERT INTO students (id, name, email) VALUES (8, 'Jackson Kim', 'jackson.kim@example.com');
+INSERT INTO students (id, name, email) VALUES (9, 'Amelia Wright', 'amelia.wright@example.com');
+INSERT INTO students (id, name, email) VALUES (10, 'Lucas Rivera', 'lucas.rivera@example.com');
+
+INSERT INTO courses (id, title, credits, student_id) VALUES (1, 'Mathematics I', 4, 1);
+INSERT INTO courses (id, title, credits, student_id) VALUES (2, 'Physics I', 4, 1);
+INSERT INTO courses (id, title, credits, student_id) VALUES (3, 'Chemistry I', 3, 2);
+INSERT INTO courses (id, title, credits, student_id) VALUES (4, 'Biology I', 3, 2);
+INSERT INTO courses (id, title, credits, student_id) VALUES (5, 'English Literature', 3, 3);
+INSERT INTO courses (id, title, credits, student_id) VALUES (6, 'History', 2, 3);
+INSERT INTO courses (id, title, credits, student_id) VALUES (7, 'Computer Science I', 4, 4);
+INSERT INTO courses (id, title, credits, student_id) VALUES (8, 'Data Structures', 4, 4);
+INSERT INTO courses (id, title, credits, student_id) VALUES (9, 'Economics', 3, 5);
+INSERT INTO courses (id, title, credits, student_id) VALUES (10, 'Accounting', 3, 5);
+INSERT INTO courses (id, title, credits, student_id) VALUES (11, 'Art History', 2, 6);
+INSERT INTO courses (id, title, credits, student_id) VALUES (12, 'Philosophy', 2, 6);
+INSERT INTO courses (id, title, credits, student_id) VALUES (13, 'Statistics', 3, 7);
+INSERT INTO courses (id, title, credits, student_id) VALUES (14, 'Operating Systems', 4, 8);
+INSERT INTO courses (id, title, credits, student_id) VALUES (15, 'Marketing', 3, 9);
+INSERT INTO courses (id, title, credits, student_id) VALUES (16, 'Finance', 3, 10);
